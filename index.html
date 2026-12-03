@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSE 29 Fun</title>
+  <style>
+    body { font-family: sans-serif; text-align: center; padding: 20px; }
+    img { width: 200px; border-radius: 50%; }
+    button { font-size: 18px; padding: 10px 20px; cursor: pointer; }
+    #runaway { position: relative; transition: left 0.15s, top 0.15s; left: 0; top: 0; }
+  </style>
+</head>
+<body>
+  <h1>Welcome to my CSE 29 page!</h1>
+
+  <!-- Bold, italic, underline -->
+  <p>This is <b>bold</b>, this is <i>italic</i>, and this is <u>underlined</u>.</p>
+
+  <!-- Image (your GitHub profile picture) -->
+  <img src="https://github.com/notaalex.png" alt="My GitHub profile picture">
+
+  <!-- Link -->
+  <p><a href="https://github.com/notaalex">Visit my GitHub</a></p>
+
+  <!-- Something fun: a button that dodges your mouse -->
+  <p>Try to click the button for a free A:</p>
+  <button id="runaway">Free A</button>
+
+  <script>
+    const button = document.getElementById("runaway");
+
+    function dodge() {
+      button.style.left = (Math.random() * 200 - 100) + "px";
+      button.style.top = (Math.random() * 200 - 100) + "px";
+    }
+
+    button.addEventListener("mouseover", dodge);
+    button.addEventListener("click", () => alert("Nice try... but you caught it!"));
+  </script>
+</body>
+</html>
